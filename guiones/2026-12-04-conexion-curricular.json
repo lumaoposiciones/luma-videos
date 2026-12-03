@@ -1,0 +1,51 @@
+{
+  "slug": "2026-12-04-conexion-curricular",
+  "portada": [
+    "Criterios,",
+    "saberes y",
+    "competencias"
+  ],
+  "recuadro_comun": "Conecta tu currículo",
+  "escenas": [
+    {
+      "foto": "puzzle pieces connect",
+      "recuadro": "¿SABES CÓMO ENCAJA TU CURRÍCULO?",
+      "titulo": "Tres piezas",
+      "texto": "que el tribunal quiere ver conectadas",
+      "voz": "¿Pones criterios, saberes y competencias sin conectarlos? Así encajan.",
+      "foto_id": 10363048
+    },
+    {
+      "foto": "students classroom elementary",
+      "num": "1",
+      "titulo": "Competencia específica",
+      "texto": "El punto de partida: lo que deben lograr",
+      "voz": "Uno: parte de la competencia específica, lo que tu alumnado debe lograr.",
+      "foto_id": 5593459
+    },
+    {
+      "foto": "checklist pen clipboard",
+      "num": "2",
+      "titulo": "Criterio de evaluación",
+      "texto": "Cómo compruebas que lo han logrado",
+      "voz": "Dos: el criterio de evaluación dice cómo compruebas que lo han logrado.",
+      "foto_id": 3659575
+    },
+    {
+      "foto": "child reading book school",
+      "num": "3",
+      "titulo": "Saberes básicos",
+      "texto": "Lo que necesitan aprender para conseguirlo",
+      "voz": "Tres: los saberes básicos son lo que necesitan aprender para conseguirlo.",
+      "foto_id": 3368474
+    },
+    {
+      "foto": "teacher planning desk documents",
+      "recuadro": "LA CLAVE PARA EL TRIBUNAL",
+      "titulo": "Todo en una fila",
+      "texto": "Competencia, criterio, saber y actividad juntos",
+      "voz": "El truco: en tu SdA, pon en la misma fila competencia, criterio, saber y actividad. ¡Sígueme!",
+      "foto_id": 2559708
+    }
+  ]
+}

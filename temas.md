@@ -20,7 +20,7 @@ Puedes añadir, quitar o reordenar temas cuando quieras: solo edita esta lista.
 - [x] 2026-11-29 · Voz y ritmo: cómo sonar seguro en el oral
 - [x] 2026-12-02 · Cómo cerrar la exposición oral
 - [x] 2026-11-27 · Evaluación formativa vs. sumativa
-- [ ] Criterios de evaluación, saberes básicos y competencias: cómo se conectan
+- [x] 2026-12-04 · Criterios de evaluación, saberes básicos y competencias: cómo se conectan
 - [ ] Las 8 competencias clave en una frase cada una
 - [ ] Inclusión real: ejemplos concretos, no teoría
 - [ ] Qué mira el tribunal en tu programación didáctica

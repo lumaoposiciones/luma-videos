@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-06-competencias-clave",
+  "portada": [
+    "Las 8",
+    "competencias",
+    "clave"
+  ],
+  "recuadro_comun": "Competencias clave",
+  "escenas": [
+    {
+      "foto": "boy reading classroom",
+      "recuadro": "¿TE SABES LAS 8 COMPETENCIAS CLAVE?",
+      "titulo": "Una frase",
+      "texto": "para cada competencia clave",
+      "voz": "¿Te lías con las ocho competencias clave? Una frase cada una.",
+      "foto_id": 4280766
+    },
+    {
+      "foto": "children reading book",
+      "num": "1",
+      "titulo": "CCL · CP",
+      "texto": "Comunicarse bien · usar varias lenguas",
+      "voz": "Lingüística: comunicarte bien. Plurilingüe: usar varias lenguas.",
+      "foto_id": 932821
+    },
+    {
+      "foto": "child microscope school",
+      "num": "2",
+      "titulo": "STEM · CD",
+      "texto": "Razonar y resolver · tecnología con criterio",
+      "voz": "STEM: razonar y resolver. Digital: tecnología con criterio.",
+      "foto_id": 1578206
+    },
+    {
+      "foto": "children friends hug",
+      "num": "3",
+      "titulo": "CPSAA · CC",
+      "texto": "Aprender a aprender · participar y convivir",
+      "voz": "Personal y social: aprender a aprender. Ciudadana: participar y convivir.",
+      "foto_id": 770690
+    },
+    {
+      "foto": "boy painting art",
+      "num": "4",
+      "titulo": "CE · CCEC",
+      "texto": "Ideas en acción · expresarse con la cultura",
+      "voz": "Emprendedora: ideas en acción. Cultural: expresarte con el arte.",
+      "foto_id": 6680402
+    },
+    {
+      "foto": "woman writing notebook desk",
+      "recuadro": "LA CLAVE PARA EL TRIBUNAL",
+      "titulo": "Usa sus siglas",
+      "texto": "y conecta cada actividad con sus competencias",
+      "voz": "El truco: usa sus siglas y conecta cada actividad con ellas. ¡Sígueme!",
+      "foto_id": 5480508
+    }
+  ]
+}

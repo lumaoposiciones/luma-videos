@@ -22,11 +22,11 @@ Puedes añadir, quitar o reordenar temas cuando quieras: solo edita esta lista.
 - [x] 2026-11-27 · Evaluación formativa vs. sumativa
 - [x] 2026-12-04 · Criterios de evaluación, saberes básicos y competencias: cómo se conectan
 - [x] 2026-12-06 · Las 8 competencias clave en una frase cada una
-- [ ] Inclusión real: ejemplos concretos, no teoría
+- [x] 2026-12-28 · Inclusión real: ejemplos concretos, no teoría
 - [ ] Qué mira el tribunal en tu programación didáctica
 - [ ] El producto final de una SdA: cómo elegirlo bien
 - [x] 2026-11-30 · Autoevaluación y coevaluación en Primaria
-- [ ] Acción tutorial y relación con las familias
+- [x] 2026-12-30 · Acción tutorial y relación con las familias
 - [ ] Competencia digital en el aula de Primaria
 - [ ] Plurilingüismo en la Comunitat Valenciana: cómo reflejarlo
 - [ ] El perfil de salida del alumnado

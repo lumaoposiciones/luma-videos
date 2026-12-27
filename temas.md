@@ -27,7 +27,22 @@ Puedes añadir, quitar o reordenar temas cuando quieras: solo edita esta lista.
 - [ ] El producto final de una SdA: cómo elegirlo bien
 - [x] 2026-11-30 · Autoevaluación y coevaluación en Primaria
 - [x] 2026-12-30 · Acción tutorial y relación con las familias
-- [ ] Competencia digital en el aula de Primaria
+- [x] 2027-01-03 · Competencia digital en el aula de Primaria
 - [ ] Plurilingüismo en la Comunitat Valenciana: cómo reflejarlo
 - [ ] El perfil de salida del alumnado
 - [ ] Atención a la diversidad: medidas de respuesta en tu programación
+- [x] 2027-01-01 · Tu semana de estudio en 4 pasos
+- [x] 2027-01-05 · Preguntas que hacen pensar
+- [x] 2027-01-07 · 4 rutinas de aula que funcionan
+- [x] 2027-01-09 · Lee bien el enunciado del supuesto
+- [x] 2027-01-11 · Cooperativo: 4 roles que funcionan
+- [x] 2027-01-13 · 4 repasos para no olvidar un tema
+- [x] 2027-01-15 · Comprensión lectora: antes, durante, después
+- [x] 2027-01-17 · Conflictos en el aula: 4 pasos
+- [x] 2027-01-19 · Justifica tu supuesto con 3 preguntas
+- [x] 2027-01-21 · Comentarios que ayudan a mejorar
+- [x] 2027-01-23 · Opositar trabajando: 4 claves
+- [x] 2027-01-25 · Gamificar con sentido: 4 claves
+- [x] 2027-01-27 · Familias que participan: 4 ideas de aula
+- [x] 2027-01-29 · Día de la Paz: 4 ideas de aula
+- [x] 2027-01-31 · Matemáticas que se tocan: 3 pasos
